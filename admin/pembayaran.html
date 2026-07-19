@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengaturan Pembayaran</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'admin', page:'pembayaran', crumb:'Pengaturan Pembayaran', title:'Pengaturan Pembayaran'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">1.5 &middot; Pengaturan Pembayaran</span>
+    <h1>Jenis tagihan sekolah</h1>
+    <p>Mengelola jenis tagihan seperti SPP, daftar ulang, dan biaya lainnya sesuai kebijakan sekolah.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Jenis Tagihan Aktif</div><div class="val">6</div><div class="sub">Berlaku TA 2025/2026</div></div>
+    <div class="stat-card"><div class="lbl">Total Tagihan Bulan Ini</div><div class="val">Rp 945jt</div><div class="sub">Seluruh jenjang</div></div>
+    <div class="stat-card"><div class="lbl">Rata-rata SPP</div><div class="val">Rp 685rb</div><div class="sub">Per siswa / bulan</div></div>
+    <div class="stat-card"><div class="lbl">Metode Pembayaran</div><div class="val">4</div><div class="sub">VA Bank, QRIS, Tunai, Transfer</div></div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div><h3 style="font-size:14.5px;">Jenis Tagihan</h3></div>
+      <button class="btn sm primary">+ Jenis Tagihan Baru</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Nama Tagihan</th><th>Jenjang</th><th>Nominal</th><th>Siklus</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><b>SPP Bulanan</b></td><td>Semua</td><td class="num">Rp 650.000 &ndash; 750.000</td><td>Bulanan</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+          <tr><td><b>Daftar Ulang</b></td><td>Semua</td><td class="num">Rp 2.500.000</td><td>Tahunan</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+          <tr><td><b>Uang Gedung (Siswa Baru)</b></td><td>Semua</td><td class="num">Rp 8.000.000</td><td>Sekali</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+          <tr><td><b>Seragam & Perlengkapan</b></td><td>Semua</td><td class="num">Rp 1.150.000</td><td>Sekali</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+          <tr><td><b>Kegiatan Tahfidz Camp</b></td><td>SMP, SMA</td><td class="num">Rp 950.000</td><td>Per kegiatan</td><td><span class="badge warn">Musiman</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+          <tr><td><b>Study Tour</b></td><td>SMA</td><td class="num">Rp 1.800.000</td><td>Per kegiatan</td><td><span class="badge neutral">Nonaktif</span></td><td><a class="btn sm ghost">Ubah</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h3>Tambah Jenis Tagihan</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Nama Tagihan</label><input placeholder="Contoh: Biaya Ujian Praktik"></div>
+        <div class="field-row">
+          <div class="field"><label>Nominal (Rp)</label><input placeholder="0"></div>
+          <div class="field"><label>Siklus</label><select><option>Bulanan</option><option>Tahunan</option><option>Sekali</option><option>Per kegiatan</option></select></div>
+        </div>
+        <div class="field"><label>Berlaku untuk Jenjang</label><select><option>Semua Jenjang</option><option>SD</option><option>SMP</option><option>SMA</option></select></div>
+        <button class="btn primary">Simpan Jenis Tagihan</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Metode Pembayaran Diterima</h3></div>
+      <div class="card-body">
+        <table>
+          <tbody>
+            <tr><td>Virtual Account Bank Syariah</td><td class="num"><span class="badge ok">Aktif</span></td></tr>
+            <tr><td>QRIS</td><td class="num"><span class="badge ok">Aktif</span></td></tr>
+            <tr><td>Transfer Manual + Upload Bukti</td><td class="num"><span class="badge ok">Aktif</span></td></tr>
+            <tr><td>Tunai di Kasir Sekolah</td><td class="num"><span class="badge ok">Aktif</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

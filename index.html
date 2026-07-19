@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login · SIAKAD Nurul Fikri</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  body{
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    padding:20px;
+  }
+
+  .login-shell{
+    width:100%; max-width:920px; min-height:560px;
+    display:grid; grid-template-columns:1.05fr 1fr;
+    background:var(--panel);
+    border-radius:32px;
+    overflow:hidden;
+    box-shadow:0 30px 70px -28px rgba(14,64,41,.38), 0 4px 14px rgba(14,64,41,.08);
+  }
+  @media(max-width:760px){ .login-shell{grid-template-columns:1fr; max-width:420px;} .art-panel{display:none;} }
+  @media(max-width:420px){ body{padding:12px;} .form-panel{padding:30px 22px;} }
+
+  /* ---------- LEFT: art panel ---------- */
+  .art-panel{
+    position:relative; overflow:hidden;
+    background:
+      radial-gradient(120% 100% at 15% 0%, rgba(255,255,255,.10), transparent 55%),
+      linear-gradient(200deg, #1F7A52 0%, #0E4029 65%, #082C1D 100%);
+    color:#F4F1E9;
+    padding:38px 34px;
+    display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .art-panel::before{
+    /* lengkung besar ala jendela mihrab, elemen khas halaman ini */
+    content:"";
+    position:absolute; left:50%; bottom:-8%; transform:translateX(-50%);
+    width:230px; height:230px;
+    border-radius:230px 230px 0 0;
+    background:rgba(244,241,233,.07);
+    border:1px solid rgba(244,241,233,.14);
+  }
+  .art-panel::after{
+    content:"";
+    position:absolute; left:50%; bottom:-8%; transform:translateX(-50%);
+    width:170px; height:170px;
+    border-radius:170px 170px 0 0;
+    background:rgba(244,241,233,.05);
+  }
+  .art-brand{display:flex; align-items:center; gap:11px; position:relative; z-index:1;}
+  .art-brand .brand-mark{width:38px; height:38px; font-size:19px;}
+  .art-brand b{display:block; font-family:'Fraunces'; font-size:15.5px; font-weight:600;}
+  .art-brand span{display:block; font-size:10.8px; color:#C9C4B4; letter-spacing:.03em;}
+
+  .art-copy{position:relative; z-index:1; max-width:280px;}
+  .art-copy h2{font-size:25px; line-height:1.28; font-weight:600; color:#fff;}
+  .art-copy p{font-size:12.8px; color:#CFE1D5; line-height:1.6; margin-top:10px;}
+
+  .role-chips{position:relative; z-index:1; display:flex; flex-wrap:wrap; gap:8px;}
+  .role-chips span{
+    padding:6px 12px; border-radius:99px; font-size:11px; font-weight:600;
+    background:rgba(244,241,233,.10); border:1px solid rgba(244,241,233,.18); color:#F4F1E9;
+  }
+
+  /* ---------- RIGHT: form panel ---------- */
+  .form-panel{padding:44px 40px; display:flex; flex-direction:column; justify-content:center;}
+  .form-panel h1{font-size:22px; font-weight:600; margin-bottom:5px;}
+  .form-panel .sub{font-size:12.8px; color:var(--ink-soft); margin-bottom:24px;}
+
+  #error-message{
+    display:none; background:var(--bad-soft); color:#9B3C2C; border-radius:12px;
+    padding:10px 13px; font-size:12.3px; font-weight:600; margin-bottom:15px;
+  }
+
+  .field .pw-row{position:relative;}
+  .field .pw-row input{padding-right:64px;}
+  .field .pw-row button{
+    position:absolute; right:6px; top:50%; transform:translateY(-50%);
+    border:none; background:none; font-size:11px; font-weight:700; color:var(--role-ink);
+    cursor:pointer; padding:6px 8px;
+  }
+
+  .login-btn{
+    width:100%; border:0; border-radius:99px; padding:12px;
+    background:var(--brand); color:#fff; font-size:13.8px; font-weight:700;
+    font-family:'Inter'; cursor:pointer; margin-top:6px;
+    box-shadow:0 14px 26px -12px rgba(31,122,82,.55);
+    transition:filter .15s ease, transform .15s ease;
+  }
+  .login-btn:hover{filter:brightness(1.05); transform:translateY(-1px);}
+  .login-btn:active{transform:translateY(0);}
+
+  .demo-hint{
+    margin-top:22px; padding:14px 16px; border-radius:16px;
+    background:var(--paper); border:1px solid var(--line); font-size:11.6px; color:var(--ink-soft);
+  }
+  .demo-hint b{display:block; margin-bottom:8px; color:var(--ink); font-size:11.8px;}
+  .demo-hint .row{display:flex; align-items:center; justify-content:space-between; padding:4px 0;}
+  .demo-hint .role-dot{
+    display:inline-block; width:7px; height:7px; border-radius:99px; margin-right:7px;
+  }
+  .demo-hint .cred{font-family:'IBM Plex Mono',monospace; color:var(--ink);}
+</style>
+</head>
+<body>
+
+  <div class="login-shell">
+
+    <div class="art-panel">
+      <div class="art-brand">
+        <div class="brand-mark">S</div>
+        <div>
+          <b>SIAKAD Nurul Fikri</b>
+          <span>Global Quranic School</span>
+        </div>
+      </div>
+
+      <div class="art-copy">
+        <h2>Satu pintu masuk untuk seluruh warga sekolah.</h2>
+        <p>Admin, operator, guru, dan wali murid masuk lewat halaman yang sama &mdash; sistem yang mengenali peran Anda secara otomatis.</p>
+      </div>
+
+      <div class="role-chips">
+        <span>Admin</span>
+        <span>Operator</span>
+        <span>Guru</span>
+        <span>Wali Murid</span>
+      </div>
+    </div>
+
+    <div class="form-panel">
+      <h1>Selamat datang kembali</h1>
+      <div class="sub">Masuk dengan akun peran Anda untuk melanjutkan.</div>
+
+      <div id="error-message">Username atau password salah.</div>
+
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="mis. admin" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="pw-row">
+            <input type="password" id="password" name="password" placeholder="Masukkan password" autocomplete="current-password" required>
+            <button type="button" id="togglePw">Lihat</button>
+          </div>
+        </div>
+        <button type="submit" class="login-btn">Masuk</button>
+      </form>
+
+      <div class="demo-hint">
+        <b>Kredensial demo</b>
+        <div class="row"><span><span class="role-dot" style="background:#1F7A52"></span>Admin</span><span class="cred">admin / password</span></div>
+        <div class="row"><span><span class="role-dot" style="background:#2C5AA0"></span>Operator</span><span class="cred">operator / password</span></div>
+        <div class="row"><span><span class="role-dot" style="background:#7B4B94"></span>Guru</span><span class="cred">guru / password</span></div>
+        <div class="row"><span><span class="role-dot" style="background:#B8792B"></span>Wali Murid</span><span class="cred">walimurid / password</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Peta akun demo: username -> {password, role, home}
+    // Ganti / tambah baris ini kalau nanti mau lebih dari satu akun per role.
+    const USERS = {
+      admin:      { password: 'password', role: 'admin',      home: 'admin/dashboard.html' },
+      operator:   { password: 'password', role: 'operator',   home: 'operator/data-siswa.html' },
+      guru:       { password: 'password', role: 'guru',       home: 'guru/absensi.html' },
+      walimurid:  { password: 'password', role: 'walimurid',  home: 'walimurid/dashboard.html' },
+    };
+
+    // Kalau sudah login (localStorage masih valid), langsung lempar ke dashboard-nya
+    // supaya user tidak perlu login ulang tiap buka index.html.
+    (function redirectIfLoggedIn(){
+      const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+      const role = localStorage.getItem('userRole');
+      if (isLoggedIn && role && USERS[role]) {
+        window.location.href = USERS[role].home;
+      }
+    })();
+
+    const form = document.getElementById('loginForm');
+    const errorMsg = document.getElementById('error-message');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const usn = document.getElementById('username').value.trim().toLowerCase();
+      const pass = document.getElementById('password').value;
+      const account = USERS[usn];
+
+      if (account && account.password === pass) {
+        errorMsg.style.display = 'none';
+        localStorage.setItem('isLoggedIn', 'true');
+        localStorage.setItem('userRole', account.role);
+        window.location.href = account.home;
+      } else {
+        errorMsg.style.display = 'block';
+      }
+    });
+
+    document.getElementById('togglePw').addEventListener('click', function () {
+      const pw = document.getElementById('password');
+      const isHidden = pw.type === 'password';
+      pw.type = isHidden ? 'text' : 'password';
+      this.textContent = isHidden ? 'Sembunyikan' : 'Lihat';
+    });
+  </script>
+
+</body>
+</html>

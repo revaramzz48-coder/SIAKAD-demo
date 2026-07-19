@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tagihan Siswa</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'operator', page:'tagihan-siswa', crumb:'Tagihan Siswa', title:'Tagihan Siswa'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">2.4 &middot; Tagihan Siswa</span>
+    <h1>Tagihan rutin & lainnya</h1>
+    <p>Membuat dan mengelola tagihan rutin seperti SPP bulanan dan biaya pendidikan lainnya.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Total Tagihan Terbit (Jul)</div><div class="val">1.248</div><div class="sub">Rp 945jt</div></div>
+    <div class="stat-card"><div class="lbl">Lunas</div><div class="val">1.041</div><div class="sub up">83,4%</div></div>
+    <div class="stat-card"><div class="lbl">Belum Lunas</div><div class="val">173</div><div class="sub">Jatuh tempo 25 Jul</div></div>
+    <div class="stat-card"><div class="lbl">Menunggak &gt; 30 hari</div><div class="val">34</div><div class="sub down">Perlu tindak lanjut</div></div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="pill-toggle">
+        <button class="active">Semua</button>
+        <button>Lunas</button>
+        <button>Belum Lunas</button>
+        <button>Menunggak</button>
+      </div>
+      <button class="btn sm primary">+ Terbitkan Tagihan</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Siswa</th><th>Jenis Tagihan</th><th class="num">Nominal</th><th>Jatuh Tempo</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">ZA</div><div class="meta"><b>Zaidan Al Kusuma</b><span>7B</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 700.000</td><td>25 Jul 2026</td><td><span class="badge ok">Lunas</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">MF</div><div class="meta"><b>Muhammad Faiz</b><span>2A</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 650.000</td><td>25 Jul 2026</td><td><span class="badge warn">Belum Lunas</span></td><td><a class="btn sm ghost">Ingatkan</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">RP</div><div class="meta"><b>Raihan Pratama</b><span>10A</span></div></div></td><td>SPP Juni 2026</td><td class="num">Rp 750.000</td><td>25 Jun 2026</td><td><span class="badge bad">Menunggak 24 hari</span></td><td><a class="btn sm ghost">Ingatkan</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">AS</div><div class="meta"><b>Aisyah Salsabila</b><span>8A</span></div></div></td><td>Kegiatan Tahfidz Camp</td><td class="num">Rp 950.000</td><td>1 Ags 2026</td><td><span class="badge warn">Belum Lunas</span></td><td><a class="btn sm ghost">Ingatkan</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">KH</div><div class="meta"><b>Khadijah Humairah</b><span>12A</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 750.000</td><td>25 Jul 2026</td><td><span class="badge ok">Lunas</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Terbitkan Tagihan Massal</h3><div class="desc">Berlaku untuk satu kelas, jenjang, atau seluruh siswa</div></div>
+    <div class="card-body">
+      <div class="field-row">
+        <div class="field"><label>Jenis Tagihan</label><select><option>SPP Bulanan</option><option>Daftar Ulang</option><option>Kegiatan Tahfidz Camp</option><option>Study Tour</option></select></div>
+        <div class="field"><label>Target</label><select><option>Semua Siswa</option><option>Per Jenjang</option><option>Per Kelas</option></select></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Nominal (Rp)</label><input placeholder="0"></div>
+        <div class="field"><label>Jatuh Tempo</label><input type="date"></div>
+      </div>
+      <button class="btn primary">Terbitkan Tagihan</button>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

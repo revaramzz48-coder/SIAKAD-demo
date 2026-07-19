@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Admin</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'admin', page:'dashboard', crumb:'Dashboard', title:'Dashboard'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">1.1 &middot; Dashboard</span>
+    <h1>Ringkasan sistem, real-time</h1>
+    <p>Gambaran cepat data siswa, absensi, pembayaran, dan aktivitas sistem hari ini.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card">
+      <div class="lbl">Total Siswa Aktif</div>
+      <div class="val">1.248</div>
+      <div class="sub up">↑ 32 siswa baru bulan ini</div>
+    </div>
+    <div class="stat-card">
+      <div class="lbl">Kehadiran Hari Ini</div>
+      <div class="val">96,4%</div>
+      <div class="sub up">1.203 hadir dari 1.248</div>
+    </div>
+    <div class="stat-card">
+      <div class="lbl">Tagihan Terbayar (Jul)</div>
+      <div class="val">Rp 842jt</div>
+      <div class="sub down">89% dari total tagihan</div>
+    </div>
+    <div class="stat-card">
+      <div class="lbl">Pengajuan Aset Pending</div>
+      <div class="val">7</div>
+      <div class="sub">Menunggu persetujuan admin</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head">
+        <div><h3>Aktivitas Sistem Terbaru</h3><div class="desc">Log tindakan seluruh peran, terkini di atas</div></div>
+        <a class="btn sm ghost" href="laporan-global.html">Lihat semua</a>
+      </div>
+      <div class="card-body flush">
+        <ul class="timeline" style="padding:16px 18px;">
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Operator memvalidasi 14 pembayaran SPP kelas 7B</b>
+            <div class="tmeta">Fajar Ramadhan &middot; Hari ini, 09.42</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Guru Ust. Ahmad Zaki menginput nilai UTS Tahfidz kelas 8A</b>
+            <div class="tmeta">Ust. Ahmad Zaki &middot; Hari ini, 08.55</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Pengajuan aset "Proyektor Ruang 5" menunggu persetujuan</b>
+            <div class="tmeta">Operator &middot; Hari ini, 08.10</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Admin menambahkan periode Semester Ganjil 2026/2027</b>
+            <div class="tmeta">Sri Wahyuni &middot; Kemarin, 16.20</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">3 akun Wali Murid baru diaktifkan untuk kelas 1C</b>
+            <div class="tmeta">Sistem &middot; Kemarin, 11.05</div>
+          </div></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Status per Jenjang</h3></div>
+      <div class="card-body">
+        <div style="margin-bottom:16px;">
+          <div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:6px;"><span>SD</span><b>97% hadir</b></div>
+          <div class="progress"><i style="width:97%"></i></div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:6px;"><span>SMP</span><b>95% hadir</b></div>
+          <div class="progress"><i style="width:95%"></i></div>
+        </div>
+        <div style="margin-bottom:16px;">
+          <div style="display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:6px;"><span>SMA</span><b>96% hadir</b></div>
+          <div class="progress"><i style="width:96%"></i></div>
+        </div>
+        <div class="notice" style="margin-top:18px; margin-bottom:0;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="8" r=".4" fill="currentColor"/></svg>
+          <div>
+            <b>Laporan bulanan siap</b>
+            Rekap absensi & pembayaran Juni 2026 sudah dapat diunduh di Laporan Global.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

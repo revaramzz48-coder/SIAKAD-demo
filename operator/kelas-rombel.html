@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelas & Rombel</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'operator', page:'kelas-rombel', crumb:'Kelas & Rombel', title:'Kelas & Rombel'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">2.2 &middot; Kelas & Rombel</span>
+    <h1>Pembagian rombongan belajar</h1>
+    <p>Mengatur pembagian kelas siswa berdasarkan jenjang dan kebutuhan akademik sekolah.</p>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="pill-toggle">
+        <button class="active">Semua</button>
+        <button>SD</button>
+        <button>SMP</button>
+        <button>SMA</button>
+      </div>
+      <button class="btn sm primary">+ Buat Rombel</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Rombel</th><th>Jenjang</th><th>Wali Kelas</th><th class="num">Jumlah Siswa</th><th class="num">Kapasitas</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><b>1C</b></td><td>SD</td><td>Rina Anggraini, S.Pd.</td><td class="num">26</td><td class="num">28</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><b>7B</b></td><td>SMP</td><td>Ust. Ahmad Zaki</td><td class="num">32</td><td class="num">32</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><b>8A</b></td><td>SMP</td><td>Dewi Puspita, S.Pd.</td><td class="num">30</td><td class="num">32</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><b>10A</b></td><td>SMA</td><td>Bambang Hartono, S.Pd.</td><td class="num">28</td><td class="num">30</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><b>12A</b></td><td>SMA</td><td>Nur Aini, S.Pd.</td><td class="num">27</td><td class="num">30</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h3>Buat Rombongan Belajar</h3></div>
+      <div class="card-body">
+        <div class="field-row">
+          <div class="field"><label>Nama Rombel</label><input placeholder="Contoh: 7C"></div>
+          <div class="field"><label>Jenjang</label><select><option>SD</option><option>SMP</option><option>SMA</option></select></div>
+        </div>
+        <div class="field"><label>Wali Kelas</label><select><option>Pilih guru...</option><option>Ust. Ahmad Zaki</option><option>Dewi Puspita, S.Pd.</option><option>Rani Nuraini, S.Pd.</option></select></div>
+        <div class="field"><label>Kapasitas Maksimal</label><input placeholder="32"></div>
+        <button class="btn primary">Simpan Rombel</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Pindahkan Siswa Antar Kelas</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Siswa</label><input placeholder="Cari nama siswa..."></div>
+        <div class="field-row">
+          <div class="field"><label>Dari Kelas</label><input value="7A" disabled></div>
+          <div class="field"><label>Ke Kelas</label><select><option>7B</option><option>7C</option></select></div>
+        </div>
+        <div class="field"><label>Alasan Pindah</label><textarea rows="2" placeholder="Contoh: penyesuaian rasio kelas"></textarea></div>
+        <button class="btn primary">Pindahkan Siswa</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

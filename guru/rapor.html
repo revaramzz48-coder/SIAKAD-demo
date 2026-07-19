@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rapor Siswa</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'guru', page:'rapor', crumb:'Rapor Siswa', title:'Rapor Siswa'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">3.3 &middot; Rapor Siswa</span>
+    <h1>Laporan hasil belajar per semester</h1>
+    <p>Menyusun dan mengelola laporan hasil belajar siswa per semester.</p>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div style="display:flex; gap:8px;">
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Kelas 8A</option><option>Kelas 7B</option></select>
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Semester Genap 2025/2026</option><option>Semester Ganjil 2025/2026</option></select>
+      </div>
+      <button class="btn sm primary">Buka Rapor Kelas</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Siswa</th><th class="num">Rata-rata Akademik</th><th class="num">Kehadiran</th><th>Status Rapor</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">AS</div><div class="meta"><b>Aisyah Salsabila</b></div></div></td><td class="num">89,2</td><td class="num">94%</td><td><span class="badge ok">Selesai</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">BN</div><div class="meta"><b>Bilal Nugroho</b></div></div></td><td class="num">86,7</td><td class="num">100%</td><td><span class="badge ok">Selesai</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">CA</div><div class="meta"><b>Citra Ayu Lestari</b></div></div></td><td class="num">80,3</td><td class="num">83%</td><td><span class="badge warn">Draf</span></td><td><a class="btn sm ghost">Lengkapi</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">FH</div><div class="meta"><b>Fahri Hidayat</b></div></div></td><td class="num">74,1</td><td class="num">72%</td><td><span class="badge bad">Belum Diisi</span></td><td><a class="btn sm ghost">Isi Rapor</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div><h3>Pratinjau Rapor &mdash; Aisyah Salsabila</h3><div class="desc">Kelas 8A &middot; Semester Genap 2025/2026</div></div>
+      <a class="btn sm"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg> Unduh PDF</a>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Mata Pelajaran</th><th class="num">Nilai Akhir</th><th>Predikat</th></tr></thead>
+        <tbody>
+          <tr><td>Tahfidz Qur'an</td><td class="num">92</td><td><span class="badge ok">Sangat Baik</span></td></tr>
+          <tr><td>Bahasa Arab</td><td class="num">88</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td>Matematika</td><td class="num">85</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td>IPA Terpadu</td><td class="num">90</td><td><span class="badge ok">Sangat Baik</span></td></tr>
+          <tr><td>Bahasa Indonesia</td><td class="num">87</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td>Bahasa Inggris</td><td class="num">83</td><td><span class="badge ok">Baik</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

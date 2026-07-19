@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembayaran</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'walimurid', page:'pembayaran', crumb:'Pembayaran', title:'Pembayaran'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">4.3 &middot; Pembayaran</span>
+    <h1>Tagihan & riwayat transaksi</h1>
+    <p>Melihat tagihan, status pembayaran, dan riwayat transaksi siswa.</p>
+  </div>
+
+  <div class="notice">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><circle cx="12" cy="8" r=".4" fill="currentColor"/></svg>
+    <div><b>Tagihan bulan ini sudah lunas</b>SPP Juli 2026 telah dibayar dan divalidasi pada 19 Juli 2026.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Tagihan Aktif</h3></div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Jenis Tagihan</th><th class="num">Nominal</th><th>Jatuh Tempo</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>SPP Juli 2026</td><td class="num">Rp 700.000</td><td>25 Jul 2026</td><td><span class="badge ok">Lunas</span></td><td><a class="btn sm ghost">Kuitansi</a></td></tr>
+          <tr><td>Kegiatan Tahfidz Camp</td><td class="num">Rp 950.000</td><td>1 Agu 2026</td><td><span class="badge warn">Belum Dibayar</span></td><td><a class="btn sm primary">Bayar Sekarang</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Riwayat Transaksi</h3></div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Jenis Tagihan</th><th class="num">Nominal</th><th>Metode</th><th>Tanggal</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>SPP Juli 2026</td><td class="num">Rp 700.000</td><td>Transfer Manual</td><td>19 Jul 2026</td><td><span class="badge ok">Berhasil</span></td></tr>
+          <tr><td>SPP Juni 2026</td><td class="num">Rp 700.000</td><td>Virtual Account</td><td>23 Jun 2026</td><td><span class="badge ok">Berhasil</span></td></tr>
+          <tr><td>SPP Mei 2026</td><td class="num">Rp 700.000</td><td>QRIS</td><td>24 Mei 2026</td><td><span class="badge ok">Berhasil</span></td></tr>
+          <tr><td>Seragam & Perlengkapan</td><td class="num">Rp 1.150.000</td><td>Virtual Account</td><td>2 Jan 2026</td><td><span class="badge ok">Berhasil</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catatan Siswa</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'guru', page:'catatan-siswa', crumb:'Catatan Siswa', title:'Catatan Siswa'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">3.5 &middot; Catatan Siswa</span>
+    <h1>Perkembangan & evaluasi siswa</h1>
+    <p>Memberikan catatan perkembangan atau evaluasi siswa sebagai informasi tambahan.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head">
+        <div><h3>Catatan Terbaru &mdash; Kelas 8A</h3></div>
+        <button class="btn sm primary">+ Tambah Catatan</button>
+      </div>
+      <div class="card-body flush">
+        <ul class="timeline" style="padding:16px 18px;">
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Aisyah Salsabila &mdash; Prestasi</b>
+            <div style="font-size:12.5px; margin:3px 0;">Hafalan Juz 29 selesai lebih cepat dari target, tajwid sangat rapi.</div>
+            <div class="tmeta">Ust. Ahmad Zaki &middot; 17 Jul 2026</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Fahri Hidayat &mdash; Perlu Perhatian</b>
+            <div style="font-size:12.5px; margin:3px 0;">Sering terlambat setoran hafalan, disarankan bimbingan tambahan sore hari.</div>
+            <div class="tmeta">Ust. Ahmad Zaki &middot; 15 Jul 2026</div>
+          </div></li>
+          <li><div class="dot2"></div><div>
+            <b style="font-size:13px;">Citra Ayu Lestari &mdash; Perkembangan</b>
+            <div style="font-size:12.5px; margin:3px 0;">Mulai aktif bertanya di kelas, kepercayaan diri meningkat dibanding semester lalu.</div>
+            <div class="tmeta">Ust. Ahmad Zaki &middot; 9 Jul 2026</div>
+          </div></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Tambah Catatan Baru</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Siswa</label><input placeholder="Cari nama siswa..."></div>
+        <div class="field"><label>Kategori</label><select><option>Prestasi</option><option>Perlu Perhatian</option><option>Perkembangan Umum</option><option>Sikap & Kedisiplinan</option></select></div>
+        <div class="field"><label>Catatan</label><textarea rows="5" placeholder="Tuliskan observasi atau evaluasi..."></textarea></div>
+        <div class="field"><label>Bagikan ke Wali Murid?</label><select><option>Ya, tampilkan di portal wali murid</option><option>Tidak, catatan internal saja</option></select></div>
+        <button class="btn primary">Simpan Catatan</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

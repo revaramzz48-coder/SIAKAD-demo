@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembayaran Siswa</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'operator', page:'pembayaran-siswa', crumb:'Pembayaran Siswa', title:'Pembayaran Siswa'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">2.3 &middot; Pembayaran Siswa</span>
+    <h1>Input & validasi pembayaran</h1>
+    <p>Menginput dan memvalidasi pembayaran serta memantau status tagihan siswa secara berkala.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Menunggu Validasi</div><div class="val">18</div><div class="sub">Bukti transfer masuk</div></div>
+    <div class="stat-card"><div class="lbl">Tervalidasi Hari Ini</div><div class="val">42</div><div class="sub up">Rp 27,4jt</div></div>
+    <div class="stat-card"><div class="lbl">Total Terkumpul (Jul)</div><div class="val">Rp 842jt</div><div class="sub">89% dari tagihan</div></div>
+    <div class="stat-card"><div class="lbl">Metode Terbanyak</div><div class="val">VA Bank</div><div class="sub">61% transaksi</div></div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="pill-toggle">
+        <button class="active">Menunggu Validasi</button>
+        <button>Tervalidasi</button>
+        <button>Ditolak</button>
+      </div>
+      <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Cari nama / NIS..."></div>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Siswa</th><th>Jenis Tagihan</th><th class="num">Nominal</th><th>Metode</th><th>Tanggal Bayar</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">ZA</div><div class="meta"><b>Zaidan Al Kusuma</b><span>7B &middot; 23070142</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 700.000</td><td>Transfer Manual</td><td>19 Jul 2026</td><td><span class="badge warn">Menunggu</span></td><td><a class="btn sm ghost">Validasi</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">NF</div><div class="meta"><b>Nur Fadhila Azzahra</b><span>1C &middot; 24010089</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 650.000</td><td>QRIS</td><td>19 Jul 2026</td><td><span class="badge warn">Menunggu</span></td><td><a class="btn sm ghost">Validasi</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">RP</div><div class="meta"><b>Raihan Pratama</b><span>10A &middot; 21030015</span></div></div></td><td>Daftar Ulang</td><td class="num">Rp 2.500.000</td><td>Virtual Account</td><td>18 Jul 2026</td><td><span class="badge ok">Tervalidasi</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">AS</div><div class="meta"><b>Aisyah Salsabila</b><span>8A &middot; 23070203</span></div></div></td><td>SPP Juli 2026</td><td class="num">Rp 700.000</td><td>Tunai</td><td>18 Jul 2026</td><td><span class="badge ok">Tervalidasi</span></td><td><a class="btn sm ghost">Lihat</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">KH</div><div class="meta"><b>Khadijah Humairah</b><span>12A &middot; 20030067</span></div></div></td><td>Kegiatan Study Tour</td><td class="num">Rp 1.800.000</td><td>Transfer Manual</td><td>17 Jul 2026</td><td><span class="badge bad">Ditolak &mdash; bukti tidak jelas</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Input Pembayaran Manual (Kasir)</h3><div class="desc">Untuk pembayaran tunai langsung di sekolah</div></div>
+    <div class="card-body">
+      <div class="field-row">
+        <div class="field"><label>Siswa</label><input placeholder="Cari nama / NIS..."></div>
+        <div class="field"><label>Jenis Tagihan</label><select><option>SPP Bulanan</option><option>Daftar Ulang</option><option>Seragam & Perlengkapan</option><option>Kegiatan</option></select></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Nominal (Rp)</label><input placeholder="0"></div>
+        <div class="field"><label>Metode</label><select><option>Tunai</option><option>Transfer Manual</option><option>QRIS</option><option>Virtual Account</option></select></div>
+      </div>
+      <button class="btn primary">Catat Pembayaran & Cetak Kuitansi</button>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

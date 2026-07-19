@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Siswa</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'operator', page:'data-siswa', crumb:'Data Siswa', title:'Data Siswa'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">2.1 &middot; Data Siswa</span>
+    <h1>Data & penempatan siswa</h1>
+    <p>Menginput dan mengelola data siswa serta penempatan ke kelas atau unit sesuai jenjang pendidikan.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Total Siswa</div><div class="val">1.248</div><div class="sub">Semua jenjang</div></div>
+    <div class="stat-card"><div class="lbl">Siswa Baru TA Ini</div><div class="val">142</div><div class="sub up">Sudah ditempatkan kelas</div></div>
+    <div class="stat-card"><div class="lbl">Belum Ditempatkan</div><div class="val">3</div><div class="sub down">Perlu tindak lanjut</div></div>
+    <div class="stat-card"><div class="lbl">Mutasi Bulan Ini</div><div class="val">2</div><div class="sub">Keluar / pindah unit</div></div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Cari nama atau NIS..."></div>
+      <div style="display:flex; gap:8px;">
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Semua Jenjang</option><option>SD</option><option>SMP</option><option>SMA</option></select>
+        <button class="btn sm primary">+ Tambah Siswa</button>
+      </div>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Siswa</th><th>NIS</th><th>Kelas</th><th>Jenjang</th><th>Wali Murid</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">ZA</div><div class="meta"><b>Zaidan Al Kusuma</b><span>Laki-laki &middot; 12 thn</span></div></div></td><td class="mono">23070142</td><td>7B</td><td>SMP</td><td>Hendra Kusuma</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">NF</div><div class="meta"><b>Nur Fadhila Azzahra</b><span>Perempuan &middot; 7 thn</span></div></div></td><td class="mono">24010089</td><td>1C</td><td>SD</td><td>Rina Marlina</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">RP</div><div class="meta"><b>Raihan Pratama</b><span>Laki-laki &middot; 16 thn</span></div></div></td><td class="mono">21030015</td><td>10A</td><td>SMA</td><td>Bambang Prasetyo</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">AS</div><div class="meta"><b>Aisyah Salsabila</b><span>Perempuan &middot; 13 thn</span></div></div></td><td class="mono">23070203</td><td>8A</td><td>SMP</td><td>Ahmad Sujarwo</td><td><span class="badge warn">Baru</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">MF</div><div class="meta"><b>Muhammad Faiz</b><span>Laki-laki &middot; 9 thn</span></div></div></td><td class="mono">24010142</td><td>&mdash;</td><td>SD</td><td>Fitriani Dewi</td><td><span class="badge bad">Belum ditempatkan</span></td><td><a class="btn sm ghost">Tempatkan</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">KH</div><div class="meta"><b>Khadijah Humairah</b><span>Perempuan &middot; 17 thn</span></div></div></td><td class="mono">20030067</td><td>12A</td><td>SMA</td><td>Yusuf Hakim</td><td><span class="badge ok">Aktif</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

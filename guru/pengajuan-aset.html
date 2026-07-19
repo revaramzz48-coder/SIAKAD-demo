@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengajuan Aset</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'guru', page:'pengajuan-aset', crumb:'Pengajuan Aset', title:'Pengajuan Aset'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">3.6 &middot; Pengajuan Aset</span>
+    <h1>Kebutuhan pengadaan & perbaikan</h1>
+    <p>Mengajukan kebutuhan pengadaan atau perbaikan aset untuk mendukung kegiatan pembelajaran.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h3>Pengajuan Saya</h3></div>
+      <div class="card-body flush">
+        <table>
+          <thead><tr><th>Aset</th><th>Jenis</th><th>Diajukan</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Proyektor Ruang 5</td><td><span class="badge info">Pengadaan</span></td><td>18 Jul 2026</td><td><span class="badge warn">Menunggu</span></td></tr>
+            <tr><td>Speaker Kelas 8A</td><td><span class="badge bad">Perbaikan</span></td><td>2 Jul 2026</td><td><span class="badge ok">Selesai</span></td></tr>
+            <tr><td>Meja Guru</td><td><span class="badge info">Pengadaan</span></td><td>20 Jun 2026</td><td><span class="badge ok">Selesai</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Ajukan Kebutuhan Aset</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Nama Aset</label><input placeholder="Contoh: Proyektor Ruang 5"></div>
+        <div class="field-row">
+          <div class="field"><label>Jenis Pengajuan</label><select><option>Pengadaan Baru</option><option>Perbaikan</option></select></div>
+          <div class="field"><label>Lokasi / Ruang</label><input placeholder="Contoh: Ruang 5, SMP"></div>
+        </div>
+        <div class="field"><label>Alasan / Kondisi Saat Ini</label><textarea rows="4" placeholder="Jelaskan kebutuhan atau kerusakan yang dialami..."></textarea></div>
+        <div class="field"><label>Tingkat Urgensi</label><select><option>Biasa</option><option>Penting</option><option>Mendesak</option></select></div>
+        <button class="btn primary">Kirim Pengajuan</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

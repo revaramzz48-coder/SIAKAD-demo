@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Input Nilai</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'guru', page:'input-nilai', crumb:'Input Nilai', title:'Input Nilai'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">3.2 &middot; Input Nilai</span>
+    <h1>Nilai tugas, ulangan & ujian</h1>
+    <p>Menginput nilai tugas, ulangan, dan ujian sebagai dasar penilaian akademik siswa.</p>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div style="display:flex; gap:8px;">
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Kelas 8A</option><option>Kelas 7B</option></select>
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Tahfidz Qur'an</option><option>Bahasa Arab</option></select>
+        <select style="border:1px solid var(--line); border-radius:9px; padding:7px 10px; font-size:12.5px;"><option>Ulangan Harian</option><option>Tugas</option><option>UTS</option><option>UAS</option></select>
+      </div>
+      <button class="btn sm primary">Simpan Nilai</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Siswa</th><th>NIS</th><th class="num">Nilai (0&ndash;100)</th><th>Catatan Singkat</th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">AS</div><div class="meta"><b>Aisyah Salsabila</b></div></div></td><td class="mono">23070203</td><td class="num"><input style="width:70px; text-align:center;" value="92"></td><td><input placeholder="Opsional"></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">BN</div><div class="meta"><b>Bilal Nugroho</b></div></div></td><td class="mono">23070204</td><td class="num"><input style="width:70px; text-align:center;" value="85"></td><td><input placeholder="Opsional"></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">CA</div><div class="meta"><b>Citra Ayu Lestari</b></div></div></td><td class="mono">23070205</td><td class="num"><input style="width:70px; text-align:center;" value="78"></td><td><input placeholder="Tajwid perlu latihan"></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">DF</div><div class="meta"><b>Dzaki Firmansyah</b></div></div></td><td class="mono">23070206</td><td class="num"><input style="width:70px; text-align:center;" value="88"></td><td><input placeholder="Opsional"></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">EP</div><div class="meta"><b>Elsa Putri Ramadhani</b></div></div></td><td class="mono">23070207</td><td class="num"><input style="width:70px; text-align:center;" value="95"></td><td><input placeholder="Opsional"></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">FH</div><div class="meta"><b>Fahri Hidayat</b></div></div></td><td class="mono">23070208</td><td class="num"><input style="width:70px; text-align:center;" value="70"></td><td><input placeholder="Perlu bimbingan tambahan"></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Riwayat Penilaian &mdash; Kelas 8A, Tahfidz Qur'an</h3></div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Jenis Penilaian</th><th>Tanggal</th><th class="num">Rata-rata Kelas</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Ulangan Harian &mdash; Juz 29</td><td>12 Jul 2026</td><td class="num">86,4</td><td><span class="badge ok">Tersimpan</span></td></tr>
+          <tr><td>Tugas Setoran Hafalan</td><td>5 Jul 2026</td><td class="num">84,1</td><td><span class="badge ok">Tersimpan</span></td></tr>
+          <tr><td>UTS Semester Genap</td><td>16 Jun 2026</td><td class="num">81,7</td><td><span class="badge ok">Tersimpan</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

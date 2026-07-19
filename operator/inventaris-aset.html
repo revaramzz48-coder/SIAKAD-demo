@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventaris Aset</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'operator', page:'inventaris-aset', crumb:'Inventaris Aset', title:'Inventaris Aset'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">2.5 &middot; Inventaris Aset</span>
+    <h1>Aset sekolah, dari data hingga riwayat</h1>
+    <p>Data Aset, Pengajuan, Distribusi, Riwayat, dan Laporan Inventaris dikelola dalam satu tempat.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Total Aset Tercatat</div><div class="val">2.386</div><div class="sub">Seluruh unit</div></div>
+    <div class="stat-card"><div class="lbl">Kondisi Baik</div><div class="val">2.201</div><div class="sub up">92,2%</div></div>
+    <div class="stat-card"><div class="lbl">Perlu Perbaikan</div><div class="val">148</div><div class="sub down">6,2%</div></div>
+    <div class="stat-card"><div class="lbl">Pengajuan Pending</div><div class="val">7</div><div class="sub">Menunggu persetujuan</div></div>
+  </div>
+
+  <div class="card">
+    <div class="tabs">
+      <button class="active" data-tab="tab-data">Data Aset</button>
+      <button data-tab="tab-pengajuan">Pengajuan Aset</button>
+      <button data-tab="tab-distribusi">Distribusi Aset</button>
+      <button data-tab="tab-riwayat">Riwayat Aset</button>
+      <button data-tab="tab-laporan">Laporan Inventaris</button>
+    </div>
+
+    <div id="tab-data" class="tab-panel active">
+      <div class="toolbar">
+        <div class="desc">2.5.1 Pendataan aset meliputi nama, kategori, lokasi, jumlah, dan kondisi barang sebagai dasar pengelolaan.</div>
+        <button class="btn sm primary">+ Tambah Aset</button>
+      </div>
+      <table>
+        <thead><tr><th>Kode Aset</th><th>Nama</th><th>Kategori</th><th>Lokasi</th><th class="num">Jumlah</th><th>Kondisi</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">AST-0142</td><td>Proyektor Epson EB-X06</td><td>Elektronik</td><td>Ruang 5, SMP</td><td class="num">1</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td class="mono">AST-0058</td><td>Meja Belajar Siswa</td><td>Furnitur</td><td>Ruang 7B</td><td class="num">32</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td class="mono">AST-0221</td><td>AC Split 1 PK</td><td>Elektronik</td><td>Perpustakaan</td><td class="num">2</td><td><span class="badge warn">Perlu Servis</span></td></tr>
+          <tr><td class="mono">AST-0390</td><td>Rak Buku Kayu</td><td>Furnitur</td><td>Perpustakaan</td><td class="num">6</td><td><span class="badge ok">Baik</span></td></tr>
+          <tr><td class="mono">AST-0447</td><td>Laptop Lab Komputer</td><td>Elektronik</td><td>Lab Komputer SMA</td><td class="num">20</td><td><span class="badge bad">Rusak (3 unit)</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-pengajuan" class="tab-panel">
+      <div class="toolbar">
+        <div class="desc">2.5.2 Mengelola dan memproses pengajuan aset baik pengadaan maupun perbaikan hingga selesai.</div>
+        <button class="btn sm primary">+ Pengajuan Baru</button>
+      </div>
+      <table>
+        <thead><tr><th>Pemohon</th><th>Aset Diajukan</th><th>Jenis</th><th>Tanggal</th><th>Status</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Ust. Ahmad Zaki</td><td>Proyektor Ruang 5</td><td><span class="badge info">Pengadaan</span></td><td>18 Jul 2026</td><td><span class="badge warn">Menunggu</span></td><td><a class="btn sm ghost">Proses</a></td></tr>
+          <tr><td>Dewi Puspita, S.Pd.</td><td>AC Split Perpustakaan</td><td><span class="badge bad">Perbaikan</span></td><td>17 Jul 2026</td><td><span class="badge warn">Menunggu</span></td><td><a class="btn sm ghost">Proses</a></td></tr>
+          <tr><td>Operator TU</td><td>Laptop Lab Komputer (3 unit)</td><td><span class="badge bad">Perbaikan</span></td><td>14 Jul 2026</td><td><span class="badge info">Diproses</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+          <tr><td>Rani Nuraini, S.Pd.</td><td>Papan Tulis Kelas 9A</td><td><span class="badge info">Pengadaan</span></td><td>2 Jul 2026</td><td><span class="badge ok">Selesai</span></td><td><a class="btn sm ghost">Detail</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-distribusi" class="tab-panel">
+      <div class="toolbar">
+        <div class="desc">2.5.3 Mengatur penempatan dan perpindahan aset antar unit atau kelas secara terstruktur.</div>
+        <button class="btn sm primary">+ Distribusikan Aset</button>
+      </div>
+      <table>
+        <thead><tr><th>Aset</th><th>Dari</th><th>Ke</th><th>Tanggal</th><th>Ditangani</th></tr></thead>
+        <tbody>
+          <tr><td>10 Meja Belajar</td><td>Gudang Utama</td><td>Ruang 7C (kelas baru)</td><td>15 Jul 2026</td><td>Fajar Ramadhan</td></tr>
+          <tr><td>2 Laptop Lab</td><td>Lab Komputer SMA</td><td>Ruang Guru</td><td>10 Jul 2026</td><td>Fajar Ramadhan</td></tr>
+          <tr><td>1 Proyektor</td><td>Gudang Utama</td><td>Ruang 3A</td><td>28 Jun 2026</td><td>Fajar Ramadhan</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab-riwayat" class="tab-panel">
+      <div class="desc" style="padding:16px 18px 0 18px;">2.5.4 Menyimpan riwayat pengadaan, perbaikan, dan perpindahan aset untuk pelacakan.</div>
+      <ul class="timeline" style="padding:16px 18px;">
+        <li><div class="dot2"></div><div><b style="font-size:13px;">AST-0447 &middot; Laptop Lab Komputer</b><div class="tmeta">Perbaikan diajukan &middot; 14 Jul 2026 &middot; Operator TU</div></div></li>
+        <li><div class="dot2"></div><div><b style="font-size:13px;">AST-0058 &middot; 10 Meja Belajar Siswa</b><div class="tmeta">Dipindahkan dari Gudang Utama ke Ruang 7C &middot; 15 Jul 2026</div></div></li>
+        <li><div class="dot2"></div><div><b style="font-size:13px;">AST-0221 &middot; AC Split Perpustakaan</b><div class="tmeta">Dilaporkan perlu servis &middot; 17 Jul 2026</div></div></li>
+        <li><div class="dot2"></div><div><b style="font-size:13px;">AST-0501 &middot; Papan Tulis Kelas 9A</b><div class="tmeta">Pengadaan baru selesai &middot; 2 Jul 2026</div></div></li>
+      </ul>
+    </div>
+
+    <div id="tab-laporan" class="tab-panel">
+      <div class="desc" style="padding:16px 18px 0 18px;">2.5.5 Menyajikan laporan aset berdasarkan lokasi, kondisi, dan kebutuhan perbaikan.</div>
+      <table>
+        <thead><tr><th>Lokasi</th><th class="num">Total Aset</th><th class="num">Baik</th><th class="num">Perlu Perbaikan</th></tr></thead>
+        <tbody>
+          <tr><td>Gedung SD</td><td class="num">642</td><td class="num">601</td><td class="num">41</td></tr>
+          <tr><td>Gedung SMP</td><td class="num">815</td><td class="num">762</td><td class="num">53</td></tr>
+          <tr><td>Gedung SMA</td><td class="num">704</td><td class="num">654</td><td class="num">50</td></tr>
+          <tr><td>Perpustakaan & Aula</td><td class="num">225</td><td class="num">184</td><td class="num">4</td></tr>
+        </tbody>
+      </table>
+      <div style="padding:16px 18px;"><a class="btn sm">Unduh Laporan Inventaris (PDF)</a></div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

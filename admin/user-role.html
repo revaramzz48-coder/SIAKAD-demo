@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manajemen User & Role</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'admin', page:'user-role', crumb:'Manajemen User & Role', title:'Manajemen User & Role'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">1.2 &middot; Manajemen User & Role</span>
+    <h1>Akun pengguna dan hak akses</h1>
+    <p>Mengelola akun pengguna serta hak akses berdasarkan peran seperti Admin, Operator, Guru, dan Walimurid.</p>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat-card"><div class="lbl">Total Akun</div><div class="val">1.612</div><div class="sub">Seluruh peran</div></div>
+    <div class="stat-card"><div class="lbl">Admin & Operator</div><div class="val">9</div><div class="sub">Staf tata usaha</div></div>
+    <div class="stat-card"><div class="lbl">Guru Aktif</div><div class="val">86</div><div class="sub">Termasuk wali kelas</div></div>
+    <div class="stat-card"><div class="lbl">Akun Wali Murid</div><div class="val">1.517</div><div class="sub">Terhubung ke data siswa</div></div>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Cari nama atau email..."></div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn sm">Filter role</button>
+        <button class="btn sm primary">+ Tambah User</button>
+      </div>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Pengguna</th><th>Email</th><th>Role</th><th>Status</th><th>Login Terakhir</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="who"><div class="avatar-sm">SW</div><div class="meta"><b>Sri Wahyuni</b><span>Administrator Sistem</span></div></div></td><td class="mono">sri.wahyuni@nfgqs.sch.id</td><td><span class="badge neutral">Admin</span></td><td><span class="badge ok">Aktif</span></td><td>Hari ini, 07.58</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">FR</div><div class="meta"><b>Fajar Ramadhan</b><span>Operator Sekolah</span></div></div></td><td class="mono">fajar.r@nfgqs.sch.id</td><td><span class="badge info">Operator</span></td><td><span class="badge ok">Aktif</span></td><td>Hari ini, 09.40</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">AZ</div><div class="meta"><b>Ust. Ahmad Zaki</b><span>Guru Tahfidz, Wali Kelas 8A</span></div></div></td><td class="mono">ahmad.zaki@nfgqs.sch.id</td><td><span class="badge warn">Guru</span></td><td><span class="badge ok">Aktif</span></td><td>Hari ini, 08.50</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">DP</div><div class="meta"><b>Dewi Puspita</b><span>Guru Matematika</span></div></div></td><td class="mono">dewi.p@nfgqs.sch.id</td><td><span class="badge warn">Guru</span></td><td><span class="badge ok">Aktif</span></td><td>Kemarin, 15.12</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">HK</div><div class="meta"><b>Hendra Kusuma</b><span>Wali murid — Zaidan A. Kusuma (7B)</span></div></div></td><td class="mono">hendra.k@gmail.com</td><td><span class="badge neutral">Wali Murid</span></td><td><span class="badge ok">Aktif</span></td><td>Hari ini, 06.21</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+          <tr><td><div class="who"><div class="avatar-sm">RN</div><div class="meta"><b>Rani Nuraini</b><span>Guru Bahasa Inggris</span></div></div></td><td class="mono">rani.n@nfgqs.sch.id</td><td><span class="badge warn">Guru</span></td><td><span class="badge bad">Nonaktif</span></td><td>12 Jun 2026</td><td><a class="btn sm ghost">Kelola</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Matriks Hak Akses per Role</h3><div class="desc">Ringkasan modul yang dapat diakses tiap peran</div></div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Modul</th><th>Admin</th><th>Operator</th><th>Guru</th><th>Wali Murid</th></tr></thead>
+        <tbody>
+          <tr><td>Data Siswa & Kelas</td><td><span class="badge ok">Penuh</span></td><td><span class="badge ok">Penuh</span></td><td><span class="badge info">Lihat</span></td><td><span class="badge info">Lihat (anak)</span></td></tr>
+          <tr><td>Absensi & Nilai</td><td><span class="badge info">Lihat</span></td><td><span class="badge info">Lihat</span></td><td><span class="badge ok">Penuh</span></td><td><span class="badge info">Lihat (anak)</span></td></tr>
+          <tr><td>Pembayaran & Tagihan</td><td><span class="badge ok">Penuh</span></td><td><span class="badge ok">Penuh</span></td><td><span class="badge neutral">—</span></td><td><span class="badge info">Lihat (anak)</span></td></tr>
+          <tr><td>Inventaris Aset</td><td><span class="badge ok">Penuh</span></td><td><span class="badge ok">Penuh</span></td><td><span class="badge warn">Ajukan</span></td><td><span class="badge neutral">—</span></td></tr>
+          <tr><td>Manajemen User & Role</td><td><span class="badge ok">Penuh</span></td><td><span class="badge neutral">—</span></td><td><span class="badge neutral">—</span></td><td><span class="badge neutral">—</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

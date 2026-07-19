@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalender Akademik</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'admin', page:'kalender-akademik', crumb:'Kalender Akademik', title:'Kalender Akademik'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">1.4 &middot; Kalender Akademik</span>
+    <h1>Jadwal kegiatan & ujian</h1>
+    <p>Mengelola jadwal kegiatan, ujian, dan periode akademik yang dapat disesuaikan per jenjang pendidikan.</p>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="pill-toggle">
+        <button class="active">Semua Jenjang</button>
+        <button>SD</button>
+        <button>SMP</button>
+        <button>SMA</button>
+      </div>
+      <button class="btn sm primary">+ Tambah Kegiatan</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Tanggal</th><th>Kegiatan</th><th>Jenjang</th><th>Jenis</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">21 Jul 2026</td><td><b>Tahun Ajaran Baru 2026/2027 dimulai</b></td><td>Semua</td><td><span class="badge info">Kalender</span></td><td><span class="badge ok">Terjadwal</span></td></tr>
+          <tr><td class="mono">28&ndash;31 Jul 2026</td><td><b>Masa Ta'aruf & Orientasi Siswa Baru</b></td><td>SD, SMP</td><td><span class="badge warn">Kegiatan</span></td><td><span class="badge ok">Terjadwal</span></td></tr>
+          <tr><td class="mono">17 Agu 2026</td><td><b>Upacara HUT Kemerdekaan RI</b></td><td>Semua</td><td><span class="badge warn">Kegiatan</span></td><td><span class="badge ok">Terjadwal</span></td></tr>
+          <tr><td class="mono">14&ndash;18 Sep 2026</td><td><b>Ujian Tengah Semester Ganjil</b></td><td>Semua</td><td><span class="badge bad">Ujian</span></td><td><span class="badge ok">Terjadwal</span></td></tr>
+          <tr><td class="mono">5 Okt 2026</td><td><b>Peringatan Maulid Nabi Muhammad SAW</b></td><td>Semua</td><td><span class="badge warn">Kegiatan</span></td><td><span class="badge neutral">Draf</span></td></tr>
+          <tr><td class="mono">7&ndash;11 Des 2026</td><td><b>Ujian Akhir Semester Ganjil</b></td><td>Semua</td><td><span class="badge bad">Ujian</span></td><td><span class="badge neutral">Draf</span></td></tr>
+          <tr><td class="mono">19 Des 2026</td><td><b>Pembagian Rapor Semester Ganjil</b></td><td>Semua</td><td><span class="badge info">Kalender</span></td><td><span class="badge neutral">Draf</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Tambah Kegiatan Baru</h3></div>
+    <div class="card-body">
+      <div class="field-row">
+        <div class="field"><label>Nama Kegiatan</label><input placeholder="Contoh: Ujian Praktik Tahfidz"></div>
+        <div class="field"><label>Jenis</label><select><option>Kalender</option><option>Kegiatan</option><option>Ujian</option><option>Libur</option></select></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Tanggal Mulai</label><input type="date"></div>
+        <div class="field"><label>Tanggal Selesai</label><input type="date"></div>
+      </div>
+      <div class="field"><label>Jenjang Berlaku</label><select><option>Semua Jenjang</option><option>SD</option><option>SMP</option><option>SMA</option></select></div>
+      <button class="btn primary">Tambahkan ke Kalender</button>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>

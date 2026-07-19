@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian & Kuis</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<script>window.PAGE_CONFIG = {role:'guru', page:'ujian-kuis', crumb:'Ujian & Kuis', title:'Ujian & Kuis'};</script>
+<div id="content-source">
+
+  <div class="page-head">
+    <span class="eyebrow">3.4 &middot; Ujian & Kuis</span>
+    <h1>Soal & penilaian hasilnya</h1>
+    <p>Membuat dan mengelola soal ujian atau kuis serta penilaian hasilnya.</p>
+  </div>
+
+  <div class="card">
+    <div class="toolbar">
+      <div class="pill-toggle">
+        <button class="active">Aktif</button>
+        <button>Draf</button>
+        <button>Selesai</button>
+      </div>
+      <button class="btn sm primary">+ Buat Ujian / Kuis</button>
+    </div>
+    <div class="card-body flush">
+      <table>
+        <thead><tr><th>Judul</th><th>Kelas</th><th>Jenis</th><th>Jadwal</th><th class="num">Peserta</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><b>Kuis Hafalan Juz 30</b></td><td>8A</td><td><span class="badge info">Kuis</span></td><td>21 Jul, 08.00</td><td class="num">30</td><td><span class="badge ok">Aktif</span></td></tr>
+          <tr><td><b>UTS Bahasa Arab Semester Genap</b></td><td>7B</td><td><span class="badge bad">Ujian</span></td><td>14 Sep, 09.00</td><td class="num">32</td><td><span class="badge neutral">Draf</span></td></tr>
+          <tr><td><b>Kuis Tajwid Bab Mad</b></td><td>9A</td><td><span class="badge info">Kuis</span></td><td>10 Jul, 07.30</td><td class="num">28</td><td><span class="badge ok">Selesai</span></td></tr>
+          <tr><td><b>Ulangan Harian Fiqih</b></td><td>8A</td><td><span class="badge warn">Ulangan</span></td><td>3 Jul, 08.30</td><td class="num">30</td><td><span class="badge ok">Selesai</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head"><h3>Buat Soal Baru</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Judul Ujian / Kuis</label><input placeholder="Contoh: Kuis Hafalan Juz 30"></div>
+        <div class="field-row">
+          <div class="field"><label>Kelas</label><select><option>8A</option><option>7B</option><option>9A</option></select></div>
+          <div class="field"><label>Jenis</label><select><option>Kuis</option><option>Ulangan</option><option>Ujian</option></select></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label>Tanggal</label><input type="date"></div>
+          <div class="field"><label>Durasi (menit)</label><input placeholder="60"></div>
+        </div>
+        <button class="btn primary">Simpan sebagai Draf</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>Hasil &mdash; Kuis Tajwid Bab Mad</h3></div>
+      <div class="card-body flush">
+        <table>
+          <thead><tr><th>Siswa</th><th class="num">Skor</th></tr></thead>
+          <tbody>
+            <tr><td>Nadia Kurnia</td><td class="num">95</td></tr>
+            <tr><td>Farhan Maulana</td><td class="num">88</td></tr>
+            <tr><td>Salma Amelia</td><td class="num">76</td></tr>
+            <tr><td>Rizky Aditya</td><td class="num">64</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="../assets/layout.js"></script>
+</body>
+</html>
